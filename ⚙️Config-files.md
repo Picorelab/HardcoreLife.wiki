@@ -22,7 +22,7 @@ global_lives: True   -- `True` : Players will share theirs lifes with the server
 lang: en_EN          -- For changing the language of the plugin see above
 ```
 
-For changing the language see the [section below `lang/`](https://github.com/Chryscorelab/HardcoreLife/wiki/Config-files#lang)
+For changing the language see the [section below `lang/`](https://github.com/Chryscorelab/HardcoreLife/wiki/%E2%9A%99%EF%B8%8FConfig-files#lang)
 
 ### `lives.yml`
 
