@@ -1,5 +1,3 @@
-# Commands
-
 This section explains and shows all available commands.
 
 ## All commands
