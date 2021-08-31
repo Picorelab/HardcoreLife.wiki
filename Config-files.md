@@ -1,11 +1,39 @@
-# Configuration options
+All the configurations of the plugin can be located at `plugins/hardcorelife` (folder)
 
-Below is a table of available configuration options for the plugin.
+Structure
 
-| Config         | Values (default)     | Purpose                                                                                                                                                             |
-| -------------- | -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| starting_lives | \<integer> (3)       | The number of lives to start with.                                                                                                                                  |
-| global_lives   | \<boolean> (False)   | **False**: Players will have their own life pool. **True**: All players will share a life pool. If the life pool hits zero, all players will experience permadeath. |
-| language       | en_EN, fr_FR (en_EN) | Plugin language                                                                                                                                                     |
+```
+Hardcorelife
+├── config.yml
+├── lives.yml
+├── messagesENG.yml
+```
 
+***
+### `config.yml`
 
+This file contains three things, Is the configuration of the plugin, only him must be modified.
+
+```
+world_name: "world"  -- Name of the world where the plugin must be activated (will be rewrited)
+starting_lives: 3    -- Number of lives with which the players or server will start
+global_lives: True   -- `True` : Players will share theirs lifes with the server
+```
+
+### `lives.yml`
+
+This file contains all lives of players OR the lives of the server.
+
+```
+#UUID: "String"
+#pseudo: "pseudo"
+#lives: 2
+```
+
+### `messagesENG.yml`
+
+This file is the translation of the plugin in your language (Soon)
+
+```
+
+```
