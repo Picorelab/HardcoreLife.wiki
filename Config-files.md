@@ -14,7 +14,7 @@ Hardcorelife/ 📁
 ***
 ### `config.yml`🔧
 
-This is the only file you may need to modify. Controls the core behavior of the plugin.
+This is the only file you'll normally want to modify. Controls the core behavior of the plugin.
 
 ```
 starting_lives: 3          -- Number of lives with which the players or server will start
