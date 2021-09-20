@@ -14,19 +14,21 @@ Hardcorelife/ 📁
 ***
 ### `config.yml`🔧
 
-This file contains three things, Is the configuration of the plugin, only him must be modified.
+This is the only file you may need to modify. Controls the core behavior of the plugin.
 
 ```
-starting_lives: 3    -- Number of lives with which the players or server will start
-global_lives: True   -- `True` : Players will share theirs lifes with the server
-lang: en_EN          -- For changing the language of the plugin see above
+starting_lives: 3          -- Number of lives with which the players or server will start
+global_lives: True         -- `true` : Players will share lives with the server | `false` : Players will have their own lives
+#death_movement: true      -- Allow movement after hitting permadeath. If unset, defaults to the value of global_lives
+natural_regeneration: true -- Enable or disable natural regeneration for all worlds. For the most hardcore experience, set this to `false`
+lang: en_EN                -- For changing the language of the plugin - NOT FULLY SUPPORTED
 ```
 
 For changing the language see the [section below `lang/`](https://github.com/Chryscorelab/HardcoreLife/wiki/%E2%9A%99%EF%B8%8FConfig-files#lang)
 
 ### `lives.yml`
 
-This file contains all lives of players OR the lives of the server.
+This file contains all lives of players OR the lives of the server. We do not recommend modifying this file directly, since several [commands]() are provided to support this. If you do need to modify this file, the server MUST be shut down in order for changes to take effect.
 
 ```
 UUID:
@@ -35,14 +37,12 @@ UUID:
 
 ### `lang/`
 
-This folder contains all translations for the plugins.
+This folder contains all translations for the plugins. (NOT FULLY SUPPORTED)
 
-Actual translation are :
+Available translations are:
 ```
 French : fr_FR
 English (Default) : en_EN
 ```
 For helping us for the translation see [this section](https://github.com/Chryscorelab/HardcoreLife/wiki/Languages)
-```
 
-```
