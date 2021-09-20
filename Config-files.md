@@ -28,7 +28,7 @@ For changing the language see the [section below `lang/`](https://github.com/Chr
 
 ### `lives.yml`
 
-This file contains all lives of players OR the lives of the server. We do not recommend modifying this file directly, since several [commands]() are provided to support this. If you do need to modify this file, the server MUST be shut down in order for changes to take effect.
+This file contains all lives of players OR the lives of the server. We do not recommend modifying this file directly, since several [commands](https://github.com/Chryscorelab/HardcoreLife/wiki/Commands) are provided to support this. If you do need to modify this file, the server MUST be shut down in order for changes to take effect.
 
 ```
 UUID:
