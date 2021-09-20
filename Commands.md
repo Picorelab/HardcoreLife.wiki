@@ -4,12 +4,13 @@ This section explains and shows all available commands.
 
 - [/lives](#lives)
 - [/setlives](#setlives)
+- [/resetserver](#resetserver)
 
 ***
 
 ### `/lives`
 
-Show lives from the player or of the target player
+Show your current life count, or the life count of the target player.
 
 /lives {player}
 
@@ -31,9 +32,23 @@ Set number of lives for the target player, requires [permissions](https://github
 Set drewburr's life count to: 3
 ```
 
+drewburr will see:
+
 ```
 DaFray31 has changed your life count to: 3
 ```
 
+### `/resetserver`
 
- 
+Delete all worlds and reset the life count. When global lives is enabled and the life count hits 0, this command becomes globally accessible. This is mainly useful for when server permadeath is experienced, so a non-administrator can reset the server and continue playing.
+
+/resetserver {boolean}
+
+> Note: The `restart-script` value in spigot.yml MUST be configured for this to work properly. To test if this is the case, run `/restart`. If your server restarts automatically, you're good to go.
+
+```
+/resetserver
+Deletes all world data and life values! Use '/resetserver true' to confirm.
+**Server is being reset.**
+```
+
