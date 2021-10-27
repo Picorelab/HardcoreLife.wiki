@@ -27,6 +27,8 @@ Set number of lives for the target player, requires [permissions](https://github
 
 /setlives {player} {value}
 
+> Note: The player field can be omitted if global lives is enabled.
+
 ```
 /setlives drewburr 3
 Set drewburr's life count to: 3
@@ -49,6 +51,7 @@ Delete all worlds and reset the life count. When global lives is enabled and the
 ```
 /resetserver
 Deletes all world data and life values! Use '/resetserver true' to confirm.
+/resetserver true
 **Server is being reset.**
 ```
 
